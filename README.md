@@ -1,6 +1,31 @@
+<div align="center">
+
+<img src=".github/assets/logo.png" alt="Contrast Lab logo" width="112" height="112" />
+
 # Contrast Lab
 
-Contrast Lab is a web-based WCAG color contrast checker and color exploration workbench. It lets you edit a background/text pair, inspect the live contrast grade, preview the combination in realistic UI, generate accessible alternatives, and explore palettes, shades, harmonies, and monochromatic combinations.
+**WCAG color contrast checker and palette workbench.**
+
+Edit a background and text pair, see the live contrast grade, preview it in realistic UI, auto-fix failures and explore palettes, shades and harmonies. Note: the previous public deployment is currently offline; run it locally below.
+
+[![Live](https://img.shields.io/badge/Live-GitHub-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/SudiptoKumar/ContrastLab-)
+[![WCAG%20AA%20%2F%20AAA](https://img.shields.io/badge/WCAG%20AA%20%2F%20AAA-111111?style=for-the-badge)](#tech-stack)
+
+**[Open Contrast Lab](https://github.com/SudiptoKumar/ContrastLab-)**
+
+</div>
+
+## Screenshots
+
+<div align="center">
+
+<img src=".github/assets/screenshot-desktop.png" alt="Contrast Lab desktop screenshot" width="820" />
+
+| Phone |
+| :---: |
+| <img src=".github/assets/screenshot-phone.png" alt="Contrast Lab phone screenshot" width="300" /> |
+
+</div>
 
 All color calculations and UI interactions are implemented in the application code. The repository contains no database or application-specific API integration.
 
@@ -228,3 +253,22 @@ Use both commands before committing changes. For UI changes, also run `npm run d
 - Update the hard-coded public URL locations when the deployment domain changes.
 - Do not edit `src/routeTree.gen.ts` manually unless the TanStack Router workflow specifically requires it; it is generated route metadata.
 - Keep `public/robots.txt` synchronized with the sitemap endpoint.
+
+## Privacy and safety
+
+- All color calculations run in your browser.
+- No database, no account and no application API integration.
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Framework | TanStack Router, Vite, TypeScript |
+| Color engine | chroma-js |
+| UI | Reusable components in src/components |
+
+## Author
+
+**Sudipto Kumar (Karn)**
+
+[Portfolio](https://sudiptokumar.vercel.app) · [GitHub](https://github.com/SudiptoKumar) · [LinkedIn](https://www.linkedin.com/in/sudipto-kumar) · [Support](https://buymeacoffee.com/sudiptokumar)
