@@ -25,6 +25,7 @@ Edit a background and text pair, see the live contrast grade, preview it in real
 | :---: |
 | <img src=".github/assets/screenshot-phone.png" alt="Contrast Lab phone screenshot" width="300" /> |
 
+
 </div>
 
 All color calculations and UI interactions are implemented in the application code. The repository contains no database or application-specific API integration.
@@ -176,21 +177,20 @@ The repository does **not** define a `deploy` npm script. Use the Cloudflare/Wra
 
 ## Configuration
 
-| File | Purpose |
-|---|---|
-| `package.json` | Dependencies and development/build/lint/format scripts |
-| `package-lock.json` | npm dependency lockfile |
-| `bun.lockb` | Bun dependency lockfile |
-| `vite.config.ts` | Vite/TanStack Start configuration entry point |
-| `wrangler.jsonc` | Cloudflare Worker configuration |
-| `tsconfig.json` | TypeScript compiler configuration and `@/*` path alias |
-| `eslint.config.js` | ESLint and TypeScript/React rules |
-| `.prettierrc` | Prettier formatting rules |
-| `components.json` | UI component alias and Tailwind/shadcn configuration |
-| `public/robots.txt` | Crawler rules and sitemap location |
-| `src/routes/index.tsx` | Page state, metadata, and feature composition |
-| `src/lib/contrastUtils.ts` | Contrast/color algorithms and static color data |
-| `src/lib/sitemap.ts` | Sitemap route discovery and XML generation |
+- **`package.json`** — Dependencies and development/build/lint/format scripts
+- **`package-lock.json`** — npm dependency lockfile
+- **`bun.lockb`** — Bun dependency lockfile
+- **`vite.config.ts`** — Vite/TanStack Start configuration entry point
+- **`wrangler.jsonc`** — Cloudflare Worker configuration
+- **`tsconfig.json`** — TypeScript compiler configuration and `@/*` path alias
+- **`eslint.config.js`** — ESLint and TypeScript/React rules
+- **`.prettierrc`** — Prettier formatting rules
+- **`components.json`** — UI component alias and Tailwind/shadcn configuration
+- **`public/robots.txt`** — Crawler rules and sitemap location
+- **`src/routes/index.tsx`** — Page state, metadata, and feature composition
+- **`src/lib/contrastUtils.ts`** — Contrast/color algorithms and static color data
+- **`src/lib/sitemap.ts`** — Sitemap route discovery and XML generation
+
 
 ### Public URL Configuration
 
@@ -261,11 +261,10 @@ Use both commands before committing changes. For UI changes, also run `npm run d
 
 ## Tech stack
 
-| Layer | Technology |
-| --- | --- |
-| Framework | TanStack Router, Vite, TypeScript |
-| Color engine | chroma-js |
-| UI | Reusable components in src/components |
+- **Framework** — TanStack Router, Vite, TypeScript
+- **Color engine** — chroma-js
+- **UI** — Reusable components in src/components
+
 
 ## Author
 
